@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="liquid_glass_chip_close_description">Remove %1$s</string>
+    <style name="Animation.LiquidGlass.Dialog" parent="@android:style/Animation.Dialog">
+        <item name="android:windowEnterAnimation">@anim/liquid_glass_dialog_none</item>
+        <item name="android:windowExitAnimation">@anim/liquid_glass_dialog_exit</item>
+    </style>
+    <declare-styleable name="LiquidGlassButton">
+        <attr name="android:text"/>
+        <attr name="android:textSize"/>
+        
+        <attr name="android:textColor"/>
+    </declare-styleable>
+    <declare-styleable name="LiquidGlassChip">
+        <attr name="android:text"/>
+        <attr name="android:textSize"/>
+        
+        <attr name="android:textColor"/>
+        <attr name="android:checkable"/>
+        <attr name="android:checked"/>
+        <attr format="reference" name="glassChipIcon"/>
+        <attr format="boolean" name="glassCloseIconVisible"/>
+        
+        <attr format="boolean" name="glassCheckedIconVisible"/>
+        
+        <attr format="color" name="glassCheckedTint"/>
+    </declare-styleable>
+    <declare-styleable name="LiquidGlassChipGroup">
+        <attr format="dimension" name="glassChipSpacingHorizontal"/>
+        <attr format="dimension" name="glassChipSpacingVertical"/>
+        
+        <attr format="boolean" name="glassSingleLine"/>
+        <attr format="boolean" name="glassSingleSelection"/>
+        
+        <attr format="boolean" name="glassSelectionRequired"/>
+        
+        <attr name="backdropSourceId"/>
+    </declare-styleable>
+    <declare-styleable name="LiquidGlassFab">
+        <attr name="android:src"/>
+        
+        <attr format="color" name="glassIconTint"/>
+    </declare-styleable>
+    <declare-styleable name="LiquidGlassListGroup">
+        
+        <attr format="enum" name="glassListStyle">
+            <enum name="merged" value="0"/>
+            <enum name="separated" value="1"/>
+        </attr>
+        
+        <attr format="dimension" name="glassItemSpacing"/>
+        
+        <attr name="cornerRadius"/>
+        
+        <attr name="backdropSourceId"/>
+    </declare-styleable>
+    <declare-styleable name="LiquidGlassListItem">
+        <attr format="enum" name="glassListPosition">
+            <enum name="single" value="0"/>
+            <enum name="first" value="1"/>
+            <enum name="middle" value="2"/>
+            <enum name="last" value="3"/>
+        </attr>
+        <attr format="string" name="glassHeadline"/>
+        <attr format="string" name="glassSupportingText"/>
+        <attr format="reference" name="glassLeadingIcon"/>
+        <attr format="reference" name="glassTrailingIcon"/>
+        <attr format="string" name="glassTrailingText"/>
+        
+        <attr format="dimension" name="glassGroupCornerRadius"/>
+        <attr format="dimension" name="glassInnerCornerRadius"/>
+        
+        <attr name="android:textColor"/>
+    </declare-styleable>
+    <declare-styleable name="LiquidGlassTabBar">
+        <attr format="reference" name="glassTabEntries"/>
+    </declare-styleable>
+    <declare-styleable name="LiquidGlassTabLayout">
+        <attr name="glassTabEntries"/>
+        
+        <attr format="enum" name="glassTabMode">
+            <enum name="fixed" value="0"/>
+            <enum name="scrollable" value="1"/>
+        </attr>
+    </declare-styleable>
+    <declare-styleable name="LiquidGlassView">
+        
+        <attr format="float" name="displacementScale"/>
+        <attr format="float" name="blurAmount"/>
+        <attr format="float" name="saturation"/>
+        <attr format="float" name="aberrationIntensity"/>
+        <attr format="float" name="elasticity"/>
+        <attr format="dimension" name="cornerRadius"/>
+        
+        <attr format="dimension" name="cornerRadiusTopLeft"/>
+        <attr format="dimension" name="cornerRadiusTopRight"/>
+        <attr format="dimension" name="cornerRadiusBottomRight"/>
+        <attr format="dimension" name="cornerRadiusBottomLeft"/>
+        
+        <attr name="flatEdges">
+            <flag name="top" value="1"/>
+            <flag name="right" value="2"/>
+            <flag name="bottom" value="4"/>
+            <flag name="left" value="8"/>
+        </attr>
+        
+        <attr format="reference" name="backdropSourceId"/>
+
+        
+        <attr format="enum" name="glassMaterial">
+            <enum name="regular" value="0"/>
+            <enum name="clear" value="1"/>
+        </attr>
+        <attr format="dimension" name="bevelWidth"/>
+        <attr format="dimension" name="refractionHeight"/>
+        <attr format="float" name="dispersionStrength"/>
+        
+        <attr format="dimension" name="edgeSoftness"/>
+        <attr format="boolean" name="sensorHighlight"/>
+        <attr format="boolean" name="adaptiveTint"/>
+        
+        <attr format="boolean" name="adaptiveLensScale"/>
+        
+        <attr format="boolean" name="refractionOutward"/>
+        
+        <attr format="boolean" name="refractionNoFold"/>
+        
+        <attr format="float" name="refractionFalloff"/>
+
+        
+        <attr format="color" name="glassTint"/>
+        <attr format="float" name="glassTintStrength"/>
+    </declare-styleable>
+</resources>
